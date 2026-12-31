@@ -66,3 +66,9 @@ NOVA is ready to use and will continue to receive improvements, updates, and new
 ## License
 
 License information coming soon.
+
+# DISCLAMER
+
+This project was developed with the assistance of AI tools. AI was used as a tool to support development, problem-solving, and documentation. The design, direction, decisions, and development of NOVA remain under the project's creator's control.
+
+AI is a tool, not the creator of this project.
