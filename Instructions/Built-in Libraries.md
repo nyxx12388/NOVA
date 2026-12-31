@@ -56,22 +56,47 @@ NOVA uses explicit conversions rather than silently converting incompatible valu
 The `Math` namespace provides mathematical functionality.
 
 It can be used to organize and access mathematical operations without having to implement them yourself.
-
+Members are
 ```javascript
-// Mathematical functionality is accessed through Math.
+Math.PI
+Math.E
+Math.abs(value)
+Math.floor(value)
+Math.ceil(value)
+Math.round(value)
+Math.sqrt(value)
+Math.pow(base, exponent)
+Math.min(a,b)
+Math.max(a,b)
 ```
 
 ## 4. String
 
-The `String` namespace provides functionality related to working with text.
+`String` provides functionality related to working with text.
 
 It is intended to make common string operations easier to perform.
 
+| Function | Description |
+|---|---|
+| `String.upper()` | Returns string in all uppercase letters. |
+| `String.lower()` | Returns string in all lowercase letters. |
+| `String.trim()` | Removes leading and trailing whitespace from the string. |
+| `String.split(value)` | Splits the string into an array of strings split by char/string value |
+| `String.contains(value)` | Checks if a string contains value |
+
 ## 5. Array
 
-The `Array` namespace provides functionality related to working with arrays and their contents.
+`Array` provides functionality related to working with arrays and their contents.
 
 It complements NOVA's built-in array syntax and indexing.
+
+| Function | Description |
+|---|---|
+| `Array.push(value)` | Adds value to the end of the array |
+| `Array.pop()` | Removes from the end of the array |
+| `Array.contains(value)` | Check if the array contains value |
+| `Array.indexOf(value)` | Finds the index of value in the array |
+| `Array.clear()` | Empties the array |
 
 ## 6. System
 
@@ -82,24 +107,55 @@ It includes several subnamespaces.
 ### Random
 
 `System.Random` provides random number functionality.
+Members are
+```javascript
+System.Random.nextInt(?min, ?max)
+System.Random.nextFloat(?min, ?max)
+System.Random.seed(value)
+```
 
 ### Time
 
 `System.Time` provides time-related functionality.
+Members are
+```javascript
+System.Time.now
+System.Time.utcNow
+```
 
 ### File
 
 `System.File` provides file-related functionality.
+Members are
+```javascript
+System.File.read(path)
+System.File.write(path, content)
+System.File.exists(path)
+System.File.delete(path)
+```
 
 ### JSON
 
 `System.JSON` provides functionality for working with JSON data.
+Members are
+```javascript
+System.JSON.parse(content)
+System.stringifiy(json)
+```
 
 ### HTTPS
 
 `System.HTTPS` provides functionality for making HTTPS requests.
 
 These libraries allow NOVA programs to interact with functionality beyond basic language operations.
+Members are
+```javascript
+System.HTTPS.get(url,?header)
+System.HTTPS.delete(url,?header)
+System.HTTPS.post(url,?header)
+System.HTTPS.put(url,?header)
+System.HTTPS.patch(url,?header)
+```
 
 ## 7. Using Built-in Libraries
 
