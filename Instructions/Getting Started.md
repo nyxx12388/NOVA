@@ -49,7 +49,7 @@ Your program's output will appear in the console.
 
 ## 4. Writing Your First Program
 
-Open `AppData/scripts/main.nova` in a text editor or code editor.
+Open `AppData/scripts/main.nova` in a text editor or code editor. [Nova with VS Code](VSCode.md)
 
 Remove its existing contents and write:
 
